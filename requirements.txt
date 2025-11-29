@@ -1,0 +1,17 @@
+# Requirements inferred from `yolo.ipynb`
+# Install with: pip install -r requirements.txt
+
+opencv-python
+numpy
+matplotlib
+torch
+torchvision
+google-colab
+
+# Note:
+# - `google-colab` is only required if you plan to run the notebook in Google Colab
+#   (it provides `cv2_imshow`). On a local Windows machine you can replace uses of
+#   `cv2_imshow` with `cv2.imshow` and remove `google-colab`.
+# - For `torch`, consider installing a CUDA-enabled build from PyTorch's website
+#   if you need GPU acceleration (the simple `pip install torch` will install
+#   a CPU or default build in many cases).
